@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "synapse"
+version = "0.1.0"
+description = "A framework for agentic code intelligence."
+authors = ["Jules <agent@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.110.0"
+uvicorn = "^0.29.0"
+websockets = "^12.0"
+
+[tool.poetry.group.dev.dependencies]
+python-lsp-server = {extras = ["all"], version = "^1.11.0"}
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
